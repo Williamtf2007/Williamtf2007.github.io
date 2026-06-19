@@ -1,0 +1,72 @@
+/* Configuración general */
+body { 
+    font-family: sans-serif; 
+    margin: 0; 
+    display: flex; 
+    flex-direction: column; 
+    min-height: 100vh; 
+}
+
+/* Cabecera del sitio (Naranja claro) */
+header { 
+    background-color: #ffe4c4; 
+    padding: 20px; 
+    text-align: center; 
+    border-bottom: 2px solid #e6b38a; 
+}
+
+/* Contenedor para alinear Menú y Contenido de forma horizontal */
+.container { 
+    display: flex; 
+    flex: 1; 
+}
+
+/* Menú de navegación lateral (Azul claro) */
+nav { 
+    background-color: #e0f0ff; 
+    width: 25%; 
+    padding: 20px; 
+    border-right: 1px solid #b3d7ff; 
+}
+
+nav h3 {
+    color: #004080;
+}
+
+nav ul { 
+    list-style: none; 
+    padding: 0; 
+}
+
+nav li { 
+    margin-bottom: 12px; 
+}
+
+nav a {
+    text-decoration: none;
+    color: #0056b3;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Contenido Principal (Verde claro) */
+main { 
+    background-color: #e0ffe0; 
+    width: 75%; 
+    padding: 20px; 
+}
+
+main h2 {
+    color: #1b5e20;
+}
+
+/* Pie de página (Gris/Azulado) */
+footer { 
+    background-color: #e6ecf5; 
+    padding: 15px; 
+    text-align: center; 
+    border-top: 1px solid #cbd5e0; 
+}
